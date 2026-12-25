@@ -1,0 +1,27 @@
+LIBRARY MANAGER - RUN SUMMARY
+============================================================
+
+1. ENCAPSULATION
+  Direct access to book.__available: AttributeError (as expected)
+  Availability via is_available(): True
+
+2. BORROWING AND RETURNING
+  SUCCESS: Alice borrowed Book: Python 101 by A. Rao (ID 1)
+  EXPECTED ERROR: Bob could not borrow the already-borrowed book: Python 101 is not available for borrowing.
+  SUCCESS: Bob borrowed Magazine: Tech Today, Issue 15 (ID 2)
+  EXPECTED ERROR: Bob reached his borrow limit: Cannot borrow more than 1 items.
+  EXPECTED ERROR: Bob could not return a book he did not borrow: Python 101 is not in the list of borrowed items.
+  SUCCESS: Alice returned the book 3 days late; fee: Rs 6
+  Bob's borrowed titles: Tech Today
+
+3. POLYMORPHISM: LATE FEES FOR 3 DAYS
+  Book: Python 101 by A. Rao (ID 1)
+    Late fee: Rs 6
+  Magazine: Tech Today, Issue 15 (ID 2)
+    Late fee: Rs 3
+  DVD: The Matrix, Duration 136 mins (ID 3)
+    Late fee: Rs 15
+
+4. SHARED CLASS ATTRIBUTE
+  Total library items created: 3
+============================================================
